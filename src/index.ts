@@ -35,7 +35,7 @@ const checkIp = (value: string): string => {
 
         return (new Address4(value)).address;
     } catch (error: any) {
-        throw new Error(`${error.toString()} ${value}`);
+        throw new Error(`${error.toString()} ${value}`, { cause: error });
     }
 };
 
